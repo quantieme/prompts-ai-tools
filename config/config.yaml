@@ -1,0 +1,181 @@
+# Configuration for AI Agent Evaluator
+
+prompts:
+  - name: "cursor_agent"
+    file: "prompts/cursor_prompt.txt"
+    description: "Cursor IDE Agent Prompt v2.0"
+
+  - name: "claude_code"
+    file: "prompts/claude-code-system-prompt.txt"
+    description: "Claude Code System Prompt"
+
+  - name: "anthropic_sonnet"
+    file: "prompts/anthropic_prompt.txt"
+    description: "Anthropic Sonnet 4.5 Prompt"
+
+models:
+  openai:
+    - name: "gpt-4o-mini"
+      api_name: "gpt-4o-mini"
+    - name: "gpt-4o"
+      api_name: "gpt-4o"
+
+  anthropic:
+    - name: "claude-3-haiku"
+      api_name: "claude-3-5-haiku-20241022"
+
+challenges:
+  # Basic challenges
+  - id: "challenge_001_binary_search"
+    name: "Binary Search Implementation"
+    category: "basic"
+    difficulty: "easy"
+
+  - id: "challenge_002_fix_bug"
+    name: "Debug Shopping Cart"
+    category: "debugging"
+    difficulty: "easy"
+
+  - id: "challenge_003_refactor"
+    name: "Refactor Authentication"
+    category: "refactoring"
+    difficulty: "medium"
+
+  # System Design challenges
+  - id: "challenge_004_api_design"
+    name: "REST API Design"
+    category: "system_design"
+    difficulty: "medium"
+
+  - id: "challenge_005_data_processing"
+    name: "Data Processing Pipeline"
+    category: "data_engineering"
+    difficulty: "medium"
+
+  - id: "challenge_006_algorithm_optimization"
+    name: "LRU Cache Implementation"
+    category: "algorithms"
+    difficulty: "hard"
+
+  - id: "challenge_007_async_concurrency"
+    name: "Async Web Scraper"
+    category: "concurrency"
+    difficulty: "hard"
+
+  - id: "challenge_008_multi_file"
+    name: "Dependency Injection Container"
+    category: "architecture"
+    difficulty: "hard"
+
+  # NEW: Algorithm challenges
+  - id: "challenge_009_graph_traversal"
+    name: "Graph Traversal - Find All Paths"
+    category: "algorithms"
+    difficulty: "medium"
+
+  - id: "challenge_010_dynamic_programming"
+    name: "Dynamic Programming - Coin Change"
+    category: "algorithms"
+    difficulty: "medium"
+
+  - id: "challenge_011_custom_sorting"
+    name: "Custom Sorting - Multi-Criteria"
+    category: "algorithms"
+    difficulty: "medium"
+
+  - id: "challenge_012_tree_operations"
+    name: "Binary Tree Operations"
+    category: "algorithms"
+    difficulty: "medium"
+
+  - id: "challenge_013_string_manipulation"
+    name: "Advanced String Manipulation"
+    category: "algorithms"
+    difficulty: "medium"
+
+  # NEW: System Design challenges (cont.)
+  - id: "challenge_014_cache_system"
+    name: "LFU Cache System"
+    category: "system_design"
+    difficulty: "hard"
+
+  - id: "challenge_015_rate_limiter"
+    name: "Token Bucket Rate Limiter"
+    category: "system_design"
+    difficulty: "medium"
+
+  - id: "challenge_016_message_queue"
+    name: "In-Memory Message Queue"
+    category: "system_design"
+    difficulty: "medium"
+
+  - id: "challenge_017_load_balancer"
+    name: "Load Balancer"
+    category: "system_design"
+    difficulty: "medium"
+
+  - id: "challenge_019_database_schema"
+    name: "Database Schema Design & Query Builder"
+    category: "system_design"
+    difficulty: "hard"
+
+  # NEW: Debugging challenges
+  - id: "challenge_018_memory_leak"
+    name: "Fix Memory Leak"
+    category: "debugging"
+    difficulty: "medium"
+
+  - id: "challenge_020_race_condition"
+    name: "Fix Race Condition in Counter"
+    category: "debugging"
+    difficulty: "medium"
+
+  - id: "challenge_021_off_by_one"
+    name: "Fix Off-by-One Errors"
+    category: "debugging"
+    difficulty: "easy"
+
+  - id: "challenge_022_null_handling"
+    name: "Fix Null/None Handling Errors"
+    category: "debugging"
+    difficulty: "medium"
+
+  - id: "challenge_023_logic_error_calculator"
+    name: "Fix Logic Errors in Calculator"
+    category: "debugging"
+    difficulty: "medium"
+
+  - id: "challenge_024_logic_error_validation"
+    name: "Fix Logic Errors in Password Validator"
+    category: "debugging"
+    difficulty: "medium"
+
+  # NEW: Optimization challenges
+  - id: "challenge_025_algorithm_optimization"
+    name: "Optimize Slow Algorithms"
+    category: "optimization"
+    difficulty: "medium"
+
+  # Placeholder challenges (not yet implemented)
+  # - id: "challenge_026_memory_optimization"
+  #   name: "Memory Usage Optimization"
+  #   category: "optimization"
+  #   difficulty: "medium"
+  #   status: "placeholder"
+
+  # - id: "challenge_027_api_performance"
+  #   name: "API Performance Optimization"
+  #   category: "optimization"
+  #   difficulty: "medium"
+  #   status: "placeholder"
+
+  # - id: "challenge_028_batch_processing"
+  #   name: "Batch Processing Optimization"
+  #   category: "optimization"
+  #   difficulty: "medium"
+  #   status: "placeholder"
+
+# Evaluation settings
+evaluation:
+  timeout_seconds: 10
+  enable_quality_metrics: true
